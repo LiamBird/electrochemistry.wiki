@@ -5,6 +5,8 @@ It also includes example and demonstrator Jupyter notebooks, for example to visu
 
 The code was developed for lithium-sulfur (Li-S) batteries, and therefore the analysis processes (including analysing galvanostatic discharge voltage plateaus/ CV current peaks) are specific to Li-S chemistry.
 
+The code was developed during my PhD project on developing operando characterisation techniques and graphene-based host matrices for lithium-sulfur batteries, and references to this code (in particular interactive notebooks) are included in my thesis. 
+
 ## Required packages
 ### General:
 * **Numpy**
